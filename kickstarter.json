@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:28:15Z",
+  "generated_at": "2026-12-20T05:40:17Z",
   "kind": "kickstarter",
   "projects": [
     {
@@ -8,8 +8,8 @@
       "name": "Interface Ring: Your Agents, Memory, Health and Sleep.",
       "blurb": "Your AI agents on your finger. 24/7 Health & Sleep Tracking | Voice AI Agents | Record Ideas & Meetings | 7-Day Battery | IP68",
       "category": "Wearables",
-      "percent_funded": 7270,
-      "backers": 7726,
+      "percent_funded": 7273,
+      "backers": 7729,
       "image": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794479140&width=560&sig=EGmQ8z04dnNcaz%2FzgUwqixb9jqr78Q4cx6ROGHDMbco%3D",
       "url": "https://www.kickstarter.com/projects/rollingsquare/interface-ai-smart-ring-for-voice-notes-agents-and-health",
       "deadline": "2026-12-20T17:05:38Z"
@@ -19,8 +19,8 @@
       "name": "PLIAVO: The Fold-and-Go Piano",
       "blurb": "84 or 60 Keys | Folds to 16cm | Velocity Sensitivity | Real Keys | Standalone Play | USB & Bluetooth MIDI",
       "category": "Product Design",
-      "percent_funded": 20666,
-      "backers": 3848,
+      "percent_funded": 20676,
+      "backers": 3850,
       "image": "https://i.kickstarter.com/assets/055/733/562/c57c056113ceb5bb50e23b679186e228_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1793505463&width=560&sig=Xy%2BO3nkfMvqkyaZ3FrTM9B42s87%2BbIwoitssz4AfoxQ%3D",
       "url": "https://www.kickstarter.com/projects/pliavo/pliavo-the-84-key-piano-that-goes-with-you",
       "deadline": "2026-12-22T15:00:07Z"
@@ -31,7 +31,7 @@
       "blurb": "A compact knife with MagnaCut blade steel: refined over five years to feel better in hand, carry easier, and cut through anything.",
       "category": "Product Design",
       "percent_funded": 1030,
-      "backers": 2443,
+      "backers": 2444,
       "image": "https://i.kickstarter.com/assets/056/080/148/4071722d61bc46f6686a7639d06df93b_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796217132&width=560&sig=zoN9tFqumv0R2KKe3XGWZ%2B7ySp8p%2FQ86R%2B5tH5Ge2Qk%3D",
       "url": "https://www.kickstarter.com/projects/billy-chester/the-wesn-bok-an-edc-pocket-knife-w-magnacut-blade",
       "deadline": "2026-12-21T05:00:00Z"
@@ -41,8 +41,8 @@
       "name": "A set of titanium kitchen tools that never needs replacing.",
       "blurb": "Uncoated 99.9% pure titanium heads with stainless steel handles. Lightweight and easy to clean.",
       "category": "Product Design",
-      "percent_funded": 11725,
-      "backers": 1931,
+      "percent_funded": 11730,
+      "backers": 1932,
       "image": "https://i.kickstarter.com/assets/056/212/459/ce65afa676fdd05859cbecd9393c230a_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797413933&width=560&sig=XwOaMN71B1%2Be06z9s%2Fj2v%2FInJNBQwFDqCtZ0UFmwCJY%3D",
       "url": "https://www.kickstarter.com/projects/tiirhino-llc/pure-titanium-kitchen-tools-no-coating-no-plastic",
       "deadline": "2026-12-26T10:31:34Z"
@@ -64,7 +64,7 @@
       "blurb": "No glare. No shadows. No disturbance\u2014pure reading comfort. Handcrafted to hug your book and cast a warm, even glow across both pages.",
       "category": "Product Design",
       "percent_funded": 2073,
-      "backers": 1683,
+      "backers": 1684,
       "image": "https://i.kickstarter.com/assets/056/136/327/f43e8513d258c9f6283f80fde24cbff3_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796753663&width=560&sig=GpJ4QeoGeKX8WH8rvtLTnGyzT5pVO%2Bso3jip279cmsQ%3D",
       "url": "https://www.kickstarter.com/projects/bowio/bowio-3-book-light",
       "deadline": "2026-12-23T04:00:00Z"
@@ -74,8 +74,8 @@
       "name": "nanoOne: Professional-Grade Oral Care in Just 5 Seconds",
       "blurb": "45\u00b0 Brushing | Whitening & Gum Care | 76 Rotating Brushes | 300K+ Bristles | Tongue Cleaning | Hands-Free | Adaptive Fit | 6 Modes",
       "category": "Gadgets",
-      "percent_funded": 4521,
-      "backers": 1638,
+      "percent_funded": 4524,
+      "backers": 1639,
       "image": "https://i.kickstarter.com/assets/056/233/614/78542d95011ab1046d0ef490889fbfff_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797592206&width=560&sig=yw%2FhbEp68EJ71LJkDKObOHFL6%2BvjNsKJuJO5sxND6Rs%3D",
       "url": "https://www.kickstarter.com/projects/nanoone/nanoone-a-dentist-level-oral-care-in-just-5-seconds",
       "deadline": "2027-01-28T14:00:00Z"
@@ -114,12 +114,23 @@
       "deadline": "2026-12-26T12:06:16Z"
     },
     {
+      "id": "1353712873",
+      "name": "CUBE: The 4-in-1 Splittable Lantern, ZERO DARK CORNERS",
+      "blurb": "Splits Into 4 Lights|2K Lumens|Flashlight+Lantern|Shadowless Light|0.09lb Per Cube|3 Color Temps|IP54 Cradle|12H Runtime|Tripod Mount",
+      "category": "Hardware",
+      "percent_funded": 6882,
+      "backers": 1224,
+      "image": "https://i.kickstarter.com/assets/056/053/507/ec9e0011a42edd95de2098537d6fed57_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796038663&width=560&sig=8uGlZgidnc9lQPDjtRbnO7NuFGtsPk0cjFUFWW07q7o%3D",
+      "url": "https://www.kickstarter.com/projects/magpietech/cube-the-4-in-1-splittable-lantern",
+      "deadline": "2027-01-07T01:00:00Z"
+    },
+    {
       "id": "123755884",
       "name": "MAX ESPRESSO: Champion-Guided 3-in-1 Portable Coffee Machine",
       "blurb": "Champion-Guided |51mm Commercial Basket |Capsules & Fresh Grounds | 24-Bar Pump | Stable 92\u00b0C | Self-Heating | Full Accessory Kit",
       "category": "Product Design",
-      "percent_funded": 1812,
-      "backers": 1118,
+      "percent_funded": 1809,
+      "backers": 1117,
       "image": "https://i.kickstarter.com/assets/056/006/320/608e939c1664bfba3ac752492914e346_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795583186&width=560&sig=jlC279qT7Xy1cew%2Flk%2BTSCc%2BbrmTc63YSetvHQBs7Oo%3D",
       "url": "https://www.kickstarter.com/projects/flextail/max-espresso-champion-guided-3-in-1-portable-coffee-machine",
       "deadline": "2026-12-23T12:47:56Z"
@@ -147,26 +158,26 @@
       "deadline": "2027-01-09T13:30:00Z"
     },
     {
+      "id": "2042118190",
+      "name": "TacticalGeek: S2 Flex \u2013 Magnetic Phone Mount for Straps",
+      "blurb": "Elastic hook-and-loop design fits more backpack straps, with a strong magnetic hold for secure carry and quick phone access.",
+      "category": "Product Design",
+      "percent_funded": 1283,
+      "backers": 979,
+      "image": "https://i.kickstarter.com/assets/055/998/505/b04e0f2b934c5ef86f6aed35b7329c05_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795531882&width=560&sig=63v%2B7Ii767x58wvseT26N8beE87KVwOKPtkDihpABBk%3D",
+      "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
+      "deadline": "2026-12-24T17:59:13Z"
+    },
+    {
       "id": "1013856079",
       "name": "Unfold\u2122 - 3D Printable Wall Storage That Turns Into Art",
       "blurb": "3D printable wall storage for minis, paints, dice, cards and tools, with 235 inserts. Open, every door is a shelf. Closed, it's art.",
       "category": "3D Printing",
       "percent_funded": 1015,
-      "backers": 947,
+      "backers": 948,
       "image": "https://i.kickstarter.com/assets/055/889/037/dd47b4d6b2ba93c36546a6e50ba7441d_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794624497&width=560&sig=5Hwsw3dP9xYdEdrG7P0wbXXrNwGYuggzh8Z9u8koirU%3D",
       "url": "https://www.kickstarter.com/projects/1794044790/unfoldtm-printable-wall-storage-that-turns-into-art",
       "deadline": "2027-01-01T20:00:00Z"
-    },
-    {
-      "id": "101142427",
-      "name": "AcePick Air: Titanium Quick-Release Toothpick\u2014More Than Ever",
-      "blurb": "14.3g | Grade 5 Ti | 90\u00b0 Quick Release | Z-Lock | Replaceable Pick | Blade, Pry Bar & Glass Breaker | Small in Size. Big on Engineering",
-      "category": "Product Design",
-      "percent_funded": 4057,
-      "backers": 904,
-      "image": "https://i.kickstarter.com/assets/056/026/486/71ad9746ee48a0f257337bc6c6db4307_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795745200&width=560&sig=jtd9ElYVl48Oz9Jt8rcoyF2GNPD4mwOUYA51mlbVUWI%3D",
-      "url": "https://www.kickstarter.com/projects/1042964145/acepick-air-titanium-quick-release-toothpickmore-than-ever",
-      "deadline": "2027-01-06T13:09:07Z"
     },
     {
       "id": "2097449565",
@@ -268,17 +279,6 @@
       "deadline": "2027-01-01T13:00:03Z"
     },
     {
-      "id": "905011948",
-      "name": "PAPRYL: Dinner Is Printed on the Paper",
-      "blurb": "Seven guided parchment sheets for seven dinners for two. Place ingredients, close the parcel, and bake. No measuring, less cleanup.",
-      "category": "Product Design",
-      "percent_funded": 151,
-      "backers": 381,
-      "image": "https://i.kickstarter.com/assets/055/964/352/15917b769ddd95f8ecd308d4cd6abdfe_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795200665&width=560&sig=l49JDzK67UtnaOm6hT4giSt1yTQS98cLXdkrLNECZp0%3D",
-      "url": "https://www.kickstarter.com/projects/paprylkitchen/papryl-dinner-is-printed-on-the-paper",
-      "deadline": "2026-12-25T18:37:30Z"
-    },
-    {
       "id": "1123886981",
       "name": "ZERA Wave - The Everyday Razor Cleaning Center",
       "blurb": "+200% Blade Life | 50kHz Ultrasonic | UV-C | Air-dry Care | Compatible with All Razors | Stackable Design | Built-in Battery",
@@ -299,6 +299,28 @@
       "image": "https://i.kickstarter.com/assets/056/130/533/ff1d1e158c4281cbf7c4d0fad27deed6_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796718800&width=560&sig=wGugsSmsmDg0l8N4l%2FeCL0%2FrBCTeiMRqvGlhp%2FC%2F3gA%3D",
       "url": "https://www.kickstarter.com/projects/omninight/omninight-4k-full-color-night-vision-camera",
       "deadline": "2027-01-06T13:59:33Z"
+    },
+    {
+      "id": "345872018",
+      "name": "Modular Information Design 2.0",
+      "blurb": "Make sense of any data, big or small, without statistics. A system, a clear path and a mindset to turn complexity into understanding.",
+      "category": "Graphic Design",
+      "percent_funded": 479,
+      "backers": 362,
+      "image": "https://i.kickstarter.com/assets/056/243/297/7009e284592aff0617711a2e704d7254_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797698124&width=560&sig=N4JCIq%2FRl0NwZizvhKyhfgp%2BiPbpyh8p6jvlVb65U74%3D",
+      "url": "https://www.kickstarter.com/projects/superdot-studio/modular-information-design",
+      "deadline": "2026-12-21T15:45:07Z"
+    },
+    {
+      "id": "1005071114",
+      "name": "AZURE TITAN \u2014 The Beauty of Blue. The Power of Titanium",
+      "blurb": "GR1 Pure Titanium | Super Nonstick Cooking Surface | One Pan for Everyday Cooking | No Chemical Coatings | Lightweight",
+      "category": "Product Design",
+      "percent_funded": 1208,
+      "backers": 361,
+      "image": "https://i.kickstarter.com/assets/056/227/326/3ff9324ca3501a681890277d4c049611_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797533092&width=560&sig=8nhWQ%2FWP65zjZpgYDyXOB%2FeI%2FWzdFNt5KHSe61TF3dI%3D",
+      "url": "https://www.kickstarter.com/projects/eversttti/azure-titan-beautifully-blue-built-for-everyday-cooking",
+      "deadline": "2026-12-24T07:59:00Z"
     },
     {
       "id": "1997574266",
@@ -323,37 +345,26 @@
       "deadline": "2026-12-20T19:34:05Z"
     },
     {
-      "id": "1668824814",
-      "name": "Serapis QuietShell: Press-to-Seal Earplugs & 3-in-1 System",
-      "blurb": "A quieter night starts with our original Press-to-Seal design. White noise masks distractions; UV care helps keep earplugs cleaner.",
-      "category": "Hardware",
-      "percent_funded": 399,
-      "backers": 289,
-      "image": "https://i.kickstarter.com/assets/055/896/039/c6254cc78ab8c1a631b01b1fa76c7bc8_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794706814&width=560&sig=KswdPm7TxZRsMg%2Fi6YWFqIf%2F6VNleXa0PWkdW4oBrTM%3D",
-      "url": "https://www.kickstarter.com/projects/serapis/serapis-quietshell-earplugs-white-noise-uv-care",
-      "deadline": "2026-12-23T12:02:44Z"
-    },
-    {
-      "id": "1616421749",
-      "name": "Mini Rotary Loupe \u2014 Eagle Eyes in Your Pocket",
-      "blurb": "10x Magnification | 36% Smaller | Built From Your Feedback. The Precision-Machined Aluminum Pocket Loupe. Aeronautical Engineering.",
+      "id": "689900229",
+      "name": "4DFusion\u2122 | The Next Generation of Comfort Socks",
+      "blurb": "More Cushioning. More Airflow. More Support. Fused into One Complete System.",
       "category": "Product Design",
-      "percent_funded": 846,
-      "backers": 281,
-      "image": "https://i.kickstarter.com/assets/056/068/807/4e4f080d6d7c84c41ac80f76909d77be_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796136518&width=560&sig=JmJK7c%2FGR41zFdrcquQXsdNcdOcw31KkBjDn%2BqH4m50%3D",
-      "url": "https://www.kickstarter.com/projects/aerohart/miniloupe",
-      "deadline": "2027-01-22T00:00:00Z"
+      "percent_funded": 235,
+      "backers": 289,
+      "image": "https://i.kickstarter.com/assets/055/768/859/a838f553288119354e4edd871c8c42d8_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1793754731&width=560&sig=el%2FkNq%2B%2B0pCSdsvfOsNceDmrfAUM%2F0%2FNPU%2Fjh%2FalchE%3D",
+      "url": "https://www.kickstarter.com/projects/svbflor/4dfusion-best-most-comfortable-performance-running-socks",
+      "deadline": "2027-02-12T16:00:21Z"
     },
     {
-      "id": "632025171",
-      "name": "PlugMate Pro: World's Smallest Portable Privacy Computer",
-      "blurb": "Plug into any phone or PC to run an isolated Android workspace, keeping your private apps and data separate from your everyday device",
-      "category": "Hardware",
-      "percent_funded": 9175,
-      "backers": 271,
-      "image": "https://i.kickstarter.com/assets/056/199/204/355e0b8b122d95902d07911b954af8a3_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797321886&width=560&sig=%2ByCEWUSiji3ju6NvTTUdCAQCgNcwt4xK2P8tSgkJ%2B44%3D",
-      "url": "https://www.kickstarter.com/projects/trustkernel/trustkernel-plugmate-pro-your-thumb-sized-privacy-computer",
-      "deadline": "2027-01-03T14:59:08Z"
+      "id": "1152748431",
+      "name": "The Plank: All-Metal Modular Monitor Stand System",
+      "blurb": "Machined Aluminum & Steel | 14 Mod-Rail accessories | 4 Sizes | Tool Free Assembly | Scratch Resistant | Slate or Black | 3 YR Warranty",
+      "category": "Product Design",
+      "percent_funded": 1226,
+      "backers": 274,
+      "image": "https://i.kickstarter.com/assets/055/846/191/ddc06f352d42b704c9e20be9a01a751b_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794325841&width=560&sig=5oQvuka6T2QDqC%2FgE1ZenoRzNM%2BDo0t870quedWTPrM%3D",
+      "url": "https://www.kickstarter.com/projects/modgav/the-plank-modular-metal-monitor-stand",
+      "deadline": "2026-12-25T14:58:32Z"
     },
     {
       "id": "1100977955",
@@ -409,6 +420,17 @@
       "image": "https://i.kickstarter.com/assets/056/154/445/c02ccf6b6ef6d750f78ba2d8f74a98c2_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796896519&width=560&sig=IV5pcBNWBRi%2F9z3MrNU1OnTAV8z7wfbKh5%2BBkNwsRBM%3D",
       "url": "https://www.kickstarter.com/projects/275777124/dockorb-g1-5-in-1-compact-laser-measuring-tool-for-pros",
       "deadline": "2027-01-14T09:13:06Z"
+    },
+    {
+      "id": "1204345222",
+      "name": "Altovento Riviera An Italian Automatic Watch",
+      "blurb": "An Italian automatic watch, born from a journey through Italy, following the wind from the mountains all the way to the Riviera.",
+      "category": "Product Design",
+      "percent_funded": 752,
+      "backers": 194,
+      "image": "https://i.kickstarter.com/assets/055/492/087/7103a62ed70bd24b6c58bd6dcd3a0546_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1791879848&width=560&sig=QI47BEH%2F2etPPIDpI1xrpCJHVauwVuoN34pMyUbn6Zw%3D",
+      "url": "https://www.kickstarter.com/projects/markmors/altovento-riviera-an-italian-automatic-watch",
+      "deadline": "2026-12-31T14:59:07Z"
     },
     {
       "id": "1620816835",
@@ -477,15 +499,15 @@
       "deadline": "2027-01-29T13:00:06Z"
     },
     {
-      "id": "927207939",
-      "name": "JOULE: World's First EDC Hand-Crank Light \u2014 Endless Light",
-      "blurb": "Hand-crank power | emergency light | CNC aluminum body | 10F+120F supercapacitor | 500K cycles | FM radio | 5V output | 50-year lifespa",
-      "category": "Gadgets",
-      "percent_funded": 813,
+      "id": "203580674",
+      "name": "FLAREX \u2014A Different Kind of Portable Camping Stove",
+      "blurb": "3-in-1 Outdoor Heating, Cooking & Ambient Lighting | Dual-Layer Stainless Steel Design, Adjustable Heat Shields, 8-Slot Mounting & Comp",
+      "category": "Product Design",
+      "percent_funded": 463,
       "backers": 149,
-      "image": "https://i.kickstarter.com/assets/055/981/137/bc4afb4fc4688a46e597ed072e3927f9_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795406091&width=560&sig=L1imqrqw6q5ph2WgrmG0sLtaocqi%2FhZAdB%2BFPRZYSn8%3D",
-      "url": "https://www.kickstarter.com/projects/redantintelligent/joule-worlds-1st-edc-crank-light-endless-light-in-dark",
-      "deadline": "2027-02-14T10:00:43Z"
+      "image": "https://i.kickstarter.com/assets/056/129/385/4c6c73126ed555eb0b5cb070891c1956_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796711781&width=560&sig=jzvdt%2B%2FF4YbDDHpFFmbxS3QB3FUnF9jfCveBJREk208%3D",
+      "url": "https://www.kickstarter.com/projects/flarex-out/flarex-a-different-kind-of-portable-camping-stove-0",
+      "deadline": "2027-01-06T14:02:53Z"
     },
     {
       "id": "1714772799",
@@ -497,17 +519,6 @@
       "image": "https://i.kickstarter.com/assets/056/216/045/18681ab45c627a2a604465038d99c5d3_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797440067&width=560&sig=LbEALmm%2FZu7jvnO2VuG%2BVT%2B%2BWHPpdKrKvA48k%2FgP%2B%2BU%3D",
       "url": "https://www.kickstarter.com/projects/lifts/nomad-pocket-size-chemical-free-mosquito-protection",
       "deadline": "2026-12-23T15:02:49Z"
-    },
-    {
-      "id": "1603128507",
-      "name": "RFREAPER - PORTABLE WIRELESS HACKING TOOLKIT",
-      "blurb": "An open-source, standalone wireless research platform combining Wi-Fi, 2.4 GHz RF and infrared experimentation in one compact device.",
-      "category": "Hardware",
-      "percent_funded": 513,
-      "backers": 144,
-      "image": "https://i.kickstarter.com/assets/056/010/128/4374a9c0bddff8417491dacdd3308237_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795612060&width=560&sig=wgxtGhsGXJH1zXG7SStn42qkaLDrW0oJJM2LU%2B0hqSg%3D",
-      "url": "https://www.kickstarter.com/projects/jerry23/rfreaper",
-      "deadline": "2026-12-25T13:14:51Z"
     },
     {
       "id": "357579358",
@@ -543,15 +554,15 @@
       "deadline": "2027-01-02T14:55:48Z"
     },
     {
-      "id": "1023821641",
-      "name": "Zyren: 9-in-1 Blu-ray Hub with 15W Wireless Charging",
-      "blurb": "Read, Write, Charge & Connect | Blu-ray/DVD/CD Drive | 15W Wireless Charging | USB Hub | SD/TF Card Reader | 3.5mm Audio",
+      "id": "1074935514",
+      "name": "UNISKY: The Proactive Smart Collar That Guides Dogs Back",
+      "blurb": "Set a custom fence at home or a moving safe zone outdoors, get alerts when your dog wanders off\u2014all with no monthly GPS fees.",
       "category": "Hardware",
-      "percent_funded": 1050,
-      "backers": 130,
-      "image": "https://i.kickstarter.com/assets/056/173/386/fa07ea95d46ba77cef46d9d176291fb4_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797064821&width=560&sig=z5LETiIXI9v1hGeiSqEcNmigNB3KhYNHPBVA%2FfEFEt0%3D",
-      "url": "https://www.kickstarter.com/projects/1103753430/zyren-9-in-1-blu-ray-hub-with-15w-wireless-charging",
-      "deadline": "2027-01-06T11:24:08Z"
+      "percent_funded": 5245,
+      "backers": 131,
+      "image": "https://i.kickstarter.com/assets/056/230/758/79a73521be269674ab85a905379a9d62_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797571082&width=560&sig=mUOjZDudsHaEjiOwCsPHn0zhVI7EfHVL9orsnZKRrsI%3D",
+      "url": "https://www.kickstarter.com/projects/unisky/unisky-sirius10-pro-your-first-3-in-1-al-smart-dog-collar",
+      "deadline": "2027-01-15T15:45:05Z"
     },
     {
       "id": "294012261",
@@ -574,6 +585,17 @@
       "image": "https://i.kickstarter.com/assets/056/211/035/eb1634546c832cd76bc38d1a0f5d86b5_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797404463&width=560&sig=T%2FczVZWVU9h1cTddytUYdltLfqIXufgIi461KUgSJMg%3D",
       "url": "https://www.kickstarter.com/projects/619020748/samandjohnny-cdp-1-frame-your-cds-play-your-favorites",
       "deadline": "2027-01-12T11:59:50Z"
+    },
+    {
+      "id": "1446927535",
+      "name": "CHASING CanFish F2: The World's First 3-in-1 Fishing Scout",
+      "blurb": "Pan-Tilt HD Camera: 320\u00b0 Pan \u00b7 30 m Adjustable Depth | Dual-Frequency Sonar: 110 kHz \u00b7 310 kHz | AI Auto Cruise: Up to 50 \u00d7 50 m",
+      "category": "Hardware",
+      "percent_funded": 1525,
+      "backers": 121,
+      "image": "https://i.kickstarter.com/assets/055/880/802/64e80e75e96b8ddc2b6ca5beb5e0692c_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794557531&width=560&sig=qNe8GvABhxPAs4KsUJPAKlx770xyUAzRzhHE8SvQ2xg%3D",
+      "url": "https://www.kickstarter.com/projects/chasingcanfishf2/chasing-canfish-f2-the-worlds-first-3-in-1-fishing-scout",
+      "deadline": "2027-01-01T14:55:36Z"
     },
     {
       "id": "2044096396",
@@ -640,28 +662,6 @@
       "image": "https://i.kickstarter.com/assets/056/086/158/970432b4233376077667fae6b0037ada_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796265553&width=560&sig=8p0K4mJPBhbwkzM4pETuoJxSOfq9rU%2B5RaMMEFugj6U%3D",
       "url": "https://www.kickstarter.com/projects/1029951706/rovix-4k-ai-tracking-camera-for-everyday-content-creators",
       "deadline": "2026-12-28T11:31:03Z"
-    },
-    {
-      "id": "1563044768",
-      "name": "Guimeet GO3S: Redefining Action Cameras. Ultra-Compact.",
-      "blurb": "The ultimate 35g wearable 4K camera. 10m naked waterproof, magnetic charging & wireless mic. Capture your adventures effortlessly",
-      "category": "Camera Equipment",
-      "percent_funded": 935,
-      "backers": 94,
-      "image": "https://i.kickstarter.com/assets/055/995/516/6cce1b38334e0cb0fd1a6b106148a9b3_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795513972&width=560&sig=JnKrvpPhGgidecClhI0OTYKXNBa%2FHQRWyrSzCLwPk08%3D",
-      "url": "https://www.kickstarter.com/projects/guimeet/guimeet-go3s-35g-4k-thumb-camera-light-not-low-spec",
-      "deadline": "2027-01-09T08:14:10Z"
-    },
-    {
-      "id": "303009458",
-      "name": "KUVO: Affordable Automated Film Developing",
-      "blurb": "Go from dry film and cold chemicals to ready-to-hang film with the press of a button",
-      "category": "Camera Equipment",
-      "percent_funded": 165,
-      "backers": 93,
-      "image": "https://i.kickstarter.com/assets/055/904/212/cf8ff88ceff1b92203047698231b2ffd_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1794793064&width=560&sig=pF%2BK2K6dx1U3dBsNtARB6blaVEHu6KEB%2BMQ7EcuCyKg%3D",
-      "url": "https://www.kickstarter.com/projects/mattbechberger/kuvo-affordable-automated-film-developing",
-      "deadline": "2027-01-08T23:00:00Z"
     }
   ]
 }
