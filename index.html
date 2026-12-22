@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,900&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=faee76e53a" />
+<link rel="stylesheet" href="styles.css?v=89a317feb7" />
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -17,27 +17,37 @@
   <div class="brand">
     <span class="sweep" aria-hidden="true"></span>
     <h1>Deal&nbsp;Radar</h1>
-    <span class="brand-sub">in stock · my size · 30%+ off</span>
+    <span class="brand-sub" id="radar-tagline">in stock · my size · 30%+ off</span>
   </div>
-  <div class="status" id="status">
-    <span class="freshness" id="freshness">scanning…</span>
-    <span class="count" id="count"></span>
-  </div>
-  <div class="search-bar" id="search-bar" hidden>
-    <label for="deal-search">Search</label>
-    <input id="deal-search" type="search" autocomplete="off" spellcheck="false"
-      placeholder="Brand or item — backpack, tent, hat, flashlight, knife…" />
-    <button id="clear-search" type="button" hidden>Clear</button>
+  <nav class="feed-views" aria-label="Deal Radar views">
+    <button type="button" id="radar-view-button" aria-controls="radar-view" aria-pressed="true">My Radar</button>
+    <button type="button" id="discover-view-button" aria-controls="discover-view" aria-pressed="false">Discover</button>
+  </nav>
+  <div class="radar-header" id="radar-header">
+    <div class="status" id="status">
+      <span class="freshness" id="freshness">scanning…</span>
+      <span class="count" id="count"></span>
+      <button type="button" id="feed-refresh">Refresh deals</button>
+      <span id="feed-refresh-status" role="status"></span>
+    </div>
+    <div class="search-bar" id="search-bar" hidden>
+      <label for="deal-search">Search</label>
+      <input id="deal-search" type="search" autocomplete="off" spellcheck="false"
+        placeholder="Brand or item — backpack, tent, hat, flashlight, knife…" />
+      <button id="clear-search" type="button" hidden>Clear</button>
+    </div>
   </div>
 </header>
 
 <main>
+  <section id="radar-view" aria-label="My Radar">
   <section class="controls" id="controls" hidden>
     <div class="control-group">
       <span class="control-label">Section</span>
       <div class="chips" id="vertical-chips"></div>
     </div>
     <div class="browse-actions">
+      <button type="button" class="chip" id="drops-quick" aria-pressed="false">Drops &amp; Lows<span class="n" id="drops-quick-count">0</span></button>
       <button type="button" class="chip" id="lulu-quick">Lululemon · my sizes</button>
       <button type="button" class="chip" id="open-preferences" aria-label="Your radar: hidden items and sources">Your radar</button>
       <a class="chip add-source" href="http://100.70.109.113:8087/manage-sources" target="_blank" rel="noopener">+ Source</a>
@@ -64,6 +74,9 @@
     <div class="control-group">
       <span class="control-label">Quick</span>
       <div class="chips">
+        <button class="chip" type="button" id="drops-filter" aria-pressed="false">
+          Drops &amp; Lows<span class="n" id="drops-count">0</span>
+        </button>
         <button class="chip" type="button" id="new-filter" aria-pressed="false">
           New<span class="n" id="new-count">0</span>
         </button>
@@ -97,6 +110,102 @@
     <p class="empty-big">No deals on the radar.</p>
     <p class="empty-sub" id="empty-sub"></p>
   </section>
+  </section>
+
+  <section class="discover" id="discover-view" aria-labelledby="discover-title" hidden>
+    <header class="discover-heading">
+      <h2 id="discover-title">Discover deals</h2>
+      <p>Browse tech, video games and cool finds, or search for an exact item. Live store search sends your terms to participating stores.</p>
+    </header>
+    <form class="discover-form" id="discover-form" role="search" aria-label="Discover deals">
+      <label class="discover-query">Product, model, SKU or UPC
+        <input id="discover-query" type="search" maxlength="160" autocomplete="off" spellcheck="false"
+          placeholder="Tech deals, free games, a telescope, or an exact SKU" />
+      </label>
+      <label>Max item price (USD)
+        <input id="discover-max-usd" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Any price" />
+      </label>
+      <label>Source type
+        <select id="discover-kind">
+          <option value="">All sources</option>
+          <option value="retailer_listing">Retailer listings</option>
+          <option value="publisher_lead">Publisher leads</option>
+        </select>
+      </label>
+      <label>Category
+        <select id="discover-category" disabled><option value="">All categories</option></select>
+      </label>
+      <button type="button" id="discover-live" class="discover-action" hidden>Search stores now</button>
+    </form>
+    <section class="discover-pins" aria-labelledby="discover-pins-title">
+      <h3 id="discover-pins-title">Pinned searches</h3>
+      <div id="discover-pins"></div>
+    </section>
+    <section class="discover-spotlight discover-pinned-changes" id="discover-pinned-changes" aria-labelledby="discover-pinned-changes-title" hidden>
+      <h3 id="discover-pinned-changes-title">Pinned search changes</h3>
+      <p id="discover-pinned-summary" class="discover-status"></p>
+      <div id="discover-pinned-results"></div>
+    </section>
+    <p id="discover-budget-status" class="discover-status" role="status" hidden></p>
+    <p id="discover-live-status" class="discover-status" role="status" hidden></p>
+    <section class="discover-spotlight" id="discover-spotlight" aria-labelledby="discover-spotlight-title" hidden>
+      <h3 id="discover-spotlight-title">Spotlight</h3>
+      <ul id="discover-spotlight-results"></ul>
+    </section>
+    <section class="discover-editorial" id="discover-editorial" aria-labelledby="discover-editorial-title" hidden>
+      <h3 id="discover-editorial-title">Latest publisher finds</h3>
+      <ul id="discover-editorial-results"></ul>
+    </section>
+    <div class="discover-index-line">
+      <p id="discover-index-status" class="discover-status" role="status"></p>
+      <button type="button" class="discover-action" id="discover-online-photos" hidden>Load missing photos from stores</button>
+      <button type="button" id="discover-reload" class="discover-action" hidden>Retry index</button>
+    </div>
+    <p id="discover-history-status" class="discover-status" role="status" hidden></p>
+    <details id="discover-coverage" class="discover-coverage" hidden>
+      <summary>Source coverage</summary>
+      <ul id="discover-sources"></ul>
+    </details>
+    <section class="discover-external" aria-labelledby="discover-links-title">
+      <h3 id="discover-links-title">Search other sites</h3>
+      <p>These links open a new tab and send your search to that site.</p>
+      <ul id="discover-links"></ul>
+    </section>
+    <details class="discover-coverage discover-reference">
+      <summary>Browse stores and price references</summary>
+      <p>Open these sites to check current offers, sizes and pickup availability.</p>
+      <ul>
+        <li><a href="https://www.microcenter.com/site/brands/open-box.aspx?storeid=191" target="_blank" rel="noopener noreferrer">Micro Center Overland Park, KS — Open Box (Store #191)</a> · Live in-store open-box &amp; clearance stock</li>
+        <li><a href="https://www.microcenter.com/site/stores/overland-park.aspx?storeid=191" target="_blank" rel="noopener noreferrer">Micro Center Overland Park, KS — Store #191</a> · 9294 Metcalf Ave, Overland Park, KS</li>
+        <li><a href="https://www.microcenter.com/site/content/bundle-and-save.aspx" target="_blank" rel="noopener noreferrer">Micro Center build bundles</a> · Select Overland Park (#191) for pickup stock</li>
+        <li><a href="https://www.bhphotovideo.com/find/dealZone.jsp" target="_blank" rel="noopener noreferrer">B&amp;H Deal Zone</a> · Daily electronics offers</li>
+        <li><a href="https://www.cheapshark.com/browse" target="_blank" rel="noopener noreferrer">CheapShark</a> · Compare digital PC game prices by store</li>
+        <li><a href="https://www.dekudeals.com/" target="_blank" rel="noopener noreferrer">Deku Deals</a> · Manual reference for console price history and physical versus digital editions</li>
+        <li><a href="https://countycomm.com/" target="_blank" rel="noopener noreferrer">CountyComm</a> · Pocket tools, organizers and lights</li>
+        <li><a href="https://www.bigagnes.com/collections/gear-outlet" target="_blank" rel="noopener noreferrer">Big Agnes Gear Outlet</a> · Check tent capacity and included equipment</li>
+        <li><a href="https://www.bioliteenergy.com/collections/alpenglow-lanterns" target="_blank" rel="noopener noreferrer">BioLite</a> · Rechargeable camping lanterns</li>
+        <li><a href="https://www.insertcoinclothing.com/sale.html" target="_blank" rel="noopener noreferrer">Insert Coin Clothing sale</a> · Check available sizes</li>
+        <li><a href="https://gear.bethesda.net/collections/fallout" target="_blank" rel="noopener noreferrer">Bethesda Gear · Fallout</a> · Apparel sizes and collectibles</li>
+        <li><a href="https://shop.startrek.com/collections/jackets" target="_blank" rel="noopener noreferrer">Star Trek Shop</a> · Jackets and available sizes</li>
+        <li><a href="https://www.gl-inet.com/en-us/collections/travel-routers" target="_blank" rel="noopener noreferrer">GL.iNet US</a> · Travel routers</li>
+        <li><a href="https://shop.pimoroni.com/en-us" target="_blank" rel="noopener noreferrer">Pimoroni</a> · Maker electronics and US shipping details</li>
+        <li><a href="https://www.highpointscientific.com/used-telescopes" target="_blank" rel="noopener noreferrer">High Point Scientific used telescopes</a> · Check condition, included accessories and warranty</li>
+      </ul>
+    </details>
+    <p id="discover-count" class="discover-status" role="status"></p>
+    <div class="compare-bar" id="compare-bar" hidden>
+      <button type="button" id="compare-open" class="discover-action" aria-controls="compare-sheet">Compare</button>
+      <span id="compare-status" role="status"></span>
+      <button type="button" id="compare-clear">Clear</button>
+    </div>
+    <dialog id="compare-sheet" aria-labelledby="compare-title">
+      <header><h2 id="compare-title">Compare options</h2><button type="button" id="compare-close">Close</button></header>
+      <p>Captured prices before shipping and tax. Differences use the lowest eligible price in each currency. Selection lasts for this page.</p>
+      <div id="compare-list"></div>
+    </dialog>
+    <ul class="discover-results" id="discover-results"></ul>
+    <button type="button" class="discover-action discover-more" id="discover-more" hidden>Show more results</button>
+  </section>
 </main>
 
 <dialog id="preferences" aria-labelledby="preferences-title">
@@ -108,6 +217,7 @@
     <a class="notify-btn add-source" href="http://100.70.109.113:8087/manage-sources" target="_blank" rel="noopener">+ Add a website</a>
     <p class="notify-help">Preview a website and add it to future scans. Connect to Tailscale to reach your private source manager.</p>
     <details class="item-manager"><summary>Source health <span id="sources-summary"></span></summary>
+    <div class="chips source-health-filters" id="source-health-filters"></div>
     <label class="sr-only" for="source-search">Find a source</label><input type="search" id="source-search" placeholder="Find a source…" />
     <ul class="sources" id="sources"></ul></details>
     <label class="trial-toggle">
@@ -116,7 +226,9 @@
     </label>
     <p class="trial-help">Shows Myles Apparel, Straight Down, Cuts, Linksoul, and True Classic.</p>
     <details class="brand-manager">
-      <summary>Show or hide brands</summary>
+      <summary>Show or hide stores &amp; brands</summary>
+      <label class="sr-only" for="brand-manager-search">Find a store or brand</label>
+      <input type="search" id="brand-manager-search" class="brand-manager-search" placeholder="Find a store or brand…" />
       <div class="brand-manager-list" id="brand-manager"></div>
       <div class="brand-manager-actions">
         <button type="button" id="enable-all-brands">Enable all</button>
@@ -151,16 +263,18 @@
   </div>
 </aside>
 </dialog>
-<div class="undo-toast" id="undo-toast" role="status" hidden><span id="undo-message"></span><button type="button" id="undo-action">Undo</button><button type="button" id="dismiss-undo" aria-label="Dismiss">×</button></div>
+<div class="undo-toast" id="undo-toast" role="status" hidden><span id="undo-message"></span><button type="button" id="undo-store-action" class="undo-store-btn" hidden></button><button type="button" id="undo-action">Undo</button><button type="button" id="dismiss-undo" aria-label="Dismiss">×</button></div>
 
-<footer class="foot">
+<footer class="foot" id="radar-footer">
   <span id="generated">—</span>
   <span class="dot-sep">·</span>
   <span>Deals shown reflect the last successful scan. Stock can change after we check.</span>
 </footer>
 
-<script src="config.js?v=3c43bfa960"></script>
-<script src="preferences.js?v=bbf76b9492"></script>
-<script src="app.js?v=077de93985"></script>
+<script src="config.js?v=9ff8d8f097"></script>
+<script src="preferences.js?v=0c576344b4"></script>
+<script src="offer-validity.js?v=79994c5aa6"></script>
+<script src="discovery-search.js?v=8d29a6d254"></script>
+<script src="app.js?v=eded76d1e5"></script>
 </body>
 </html>
